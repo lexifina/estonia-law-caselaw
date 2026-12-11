@@ -1,0 +1,11 @@
+{
+  "path": "estonia/national/caselaw",
+  "name": "Estonia: case law",
+  "language": "et",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "ee/national/caselaw",
+  "coverage": "10,578 decisions of the Riigikohus (Supreme Court of Estonia) from its decision search rikos.rik.ee, one file and one commit each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
